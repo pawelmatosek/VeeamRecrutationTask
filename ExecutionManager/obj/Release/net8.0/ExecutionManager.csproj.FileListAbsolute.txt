@@ -1,0 +1,14 @@
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\bin\Release\net8.0\ExecutionManager.exe
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\bin\Release\net8.0\ExecutionManager.deps.json
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\bin\Release\net8.0\ExecutionManager.runtimeconfig.json
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\bin\Release\net8.0\ExecutionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\bin\Release\net8.0\ExecutionManager.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\ExecutionManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\ExecutionManager.AssemblyInfoInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\ExecutionManager.AssemblyInfo.cs
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\ExecutionManager.csproj.CoreCompileInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\ExecutionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\refint\ExecutionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\ExecutionManager.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\ExecutionManager.genruntimeconfig.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExecutionManager\obj\Release\net8.0\ref\ExecutionManager.dll

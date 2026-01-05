@@ -1,0 +1,12 @@
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\bin\Debug\net8.0\ExceptionManager.deps.json
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\bin\Debug\net8.0\ExceptionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\bin\Debug\net8.0\ExceptionManager.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\ExceptionManager.csproj.AssemblyReference.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\ExceptionManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\ExceptionManager.AssemblyInfoInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\ExceptionManager.AssemblyInfo.cs
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\ExceptionManager.csproj.CoreCompileInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\ExceptionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\refint\ExceptionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\ExceptionManager.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\ExceptionManager\obj\Debug\net8.0\ref\ExceptionManager.dll

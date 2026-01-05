@@ -1,0 +1,15 @@
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\bin\Debug\net8.0\ProcessManager.deps.json
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\bin\Debug\net8.0\ProcessManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\bin\Debug\net8.0\ProcessManager.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\bin\Debug\net8.0\ExceptionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\bin\Debug\net8.0\ExceptionManager.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ProcessManager.csproj.AssemblyReference.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ProcessManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ProcessManager.AssemblyInfoInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ProcessManager.AssemblyInfo.cs
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ProcessManager.csproj.CoreCompileInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ProcessM.C6067B39.Up2Date
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ProcessManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\refint\ProcessManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ProcessManager.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\ProcessManager\obj\Debug\net8.0\ref\ProcessManager.dll

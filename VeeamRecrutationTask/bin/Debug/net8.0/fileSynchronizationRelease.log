@@ -1,0 +1,192 @@
+This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:\Source
+Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:\Target
+Third question is to define File Generation Type: Automated where programm will create new files 
+                on his own or manual where user needs to create it on his own
+Inserted value is: Automated
+Fourth question is to define copying frequency. Correct values are from 1 to 12 per minute
+Inserted value is: 1
+Performing 10 copying files fromC:\Source to C:\Target with frequency: 60 per minute
+Prepare new file in source directory with name: TestFile_50fdae5e-353c-4294-b20a-91a60ab5b685
+This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:
+Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:\Source
+Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:\Target
+Third question is to define File Generation Type: Automated where programm will create new files 
+                on his own or manual where user needs to create it on his own
+Inserted value is: Automated
+Fourth question is to define copying frequency. Correct values are from 1 to 12 per minute
+Inserted value is: 1
+Performing 10 copying files from C:\Source to C:\Target every: 60 seconds
+Prepare new file in source directory with name: TestFile_b166753f-d875-402e-a412-4837acc39081
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Target
+This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:\Source
+Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:\Target
+Third question is to define File Generation Type: Automated where programm will create new files 
+                on his own or manual where user needs to create it on his own
+Inserted value is: 1
+Fourth question is to define copying frequency. Correct values are from 1 to 12 per minute
+Inserted value is: 1
+This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:\Source
+Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+Inserted value is: C:\Target
+Third question is to define File Generation Type: Automated where programm will create new files 
+                on his own or manual where user needs to create it on his own
+Inserted value is: Automated
+Fourth question is to define copying frequency. Correct values are from 1 to 12 per minute
+Inserted value is: 1
+Performing 10 iterations of copying files from C:\Source to C:\Target every: 60 seconds
+Prepare new file in source directory with name: TestFile_fce29439-8fac-483b-91c0-eaaf3a917854
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Target
+Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+Please manually add Files in C:\Source as a part of manual execution strategy
+Copying Files to Target in manual execution strategy
+Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+Please manually add Files in C:\Source as a part of manual execution strategy
+Copying Files to Target in manual execution strategy
+Copy Files from: C:\Source to C:\Destination
+Copying Files finished successfully
+Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+Prepare new file in source directory with name: TestFile_5e77f5bd-2803-4b03-9307-54f3e8dc7858
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+Prepare new file in source directory with name: TestFile_5cf44f9b-d252-48f2-b3a3-517b0359a803
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Copying Files finished successfully
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+0 iteration performed correctly
+Prepare new file in source directory with name: TestFile_51c75dac-e447-4ad0-b28e-a1047ffddf9c
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+1 iteration performed correctly
+Performing 5 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+Prepare new file in source directory with name: TestFile_96261c45-2e26-4ce5-86b0-89d13691af93
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Copying Files finished successfully
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+0 iteration performed correctly
+Prepare new file in source directory with name: TestFile_a2aa75d2-2478-4778-ba82-975226d8f0fa
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Copying Files finished successfully
+Get Target Md5s in automated execution strategy
+1 iteration performed correctly
+Prepare new file in source directory with name: TestFile_377c15fd-6664-413a-8e95-1f49278dcded
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+2 iteration performed correctly
+Performing 10 iterations of copying files from C:\Source to C:\Destination every: 1 seconds
+Prepare new file in source directory with name: TestFile_ae340c9d-98bc-4c22-81ad-a3c3bff5be58
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Copying Files finished successfully
+Get Target Md5s in automated execution strategy
+0 iteration performed correctly
+Prepare new file in source directory with name: TestFile_6693479d-5b6c-4e3b-bf1f-eaefc5367b7f
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+1 iteration performed correctly
+Prepare new file in source directory with name: TestFile_029d5953-1eb0-47bd-8346-2dd70bd08179
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+2 iteration performed correctly
+Prepare new file in source directory with name: TestFile_0ccc62fc-2692-430f-87b2-346f817bc704
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+3 iteration performed correctly
+Prepare new file in source directory with name: TestFile_9a5c5f9c-0429-4b06-a1c5-f8e4015eada1
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+4 iteration performed correctly
+Prepare new file in source directory with name: TestFile_eb395e50-7cf4-40f5-82ee-c91961b7b96c
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+5 iteration performed correctly
+Prepare new file in source directory with name: TestFile_9e1f322d-cfb1-4dc9-be82-1ba81c3972fa
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+6 iteration performed correctly
+Prepare new file in source directory with name: TestFile_18824b53-84a6-4375-9b44-6231429fe49c
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+7 iteration performed correctly
+Prepare new file in source directory with name: TestFile_2dd82e91-2bdf-4de2-94e3-9405e09e83ee
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+8 iteration performed correctly
+Prepare new file in source directory with name: TestFile_7e438372-fe7e-456c-bf6c-0d5bbe4068e8
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+9 iteration performed correctly
+Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+Prepare new file in source directory with name: TestFile_c0b59613-c12e-45b7-bb43-10db91cc1b07
+Copy Files to Target in automated execution strategy
+Copy Files from: C:\Source to C:\Destination
+Get Source Md5 in automated execution strategy
+Get Target Md5s in automated execution strategy
+Copying Files finished successfully
+0 iteration performed correctly

@@ -1,0 +1,192 @@
+1833 [1] INFO  LogSaver.FileAppenderHandler - This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+1929 [1] INFO  LogSaver.FileAppenderHandler - First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+25103 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:\Source
+25103 [1] INFO  LogSaver.FileAppenderHandler - Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+40285 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:\Target
+40287 [1] INFO  LogSaver.FileAppenderHandler - Third question is to define File Generation Type: Automated where programm will create new files 
+                on his own or manual where user needs to create it on his own
+49476 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: Automated
+49482 [1] INFO  LogSaver.FileAppenderHandler - Fourth question is to define copying frequency. Correct values are from 1 to 12 per minute
+63406 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: 1
+106305 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 copying files fromC:\Source to C:\Target with frequency: 60 per minute
+194472 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_50fdae5e-353c-4294-b20a-91a60ab5b685
+1558 [1] INFO  LogSaver.FileAppenderHandler - This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+1619 [1] INFO  LogSaver.FileAppenderHandler - First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+11752 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:
+11753 [1] INFO  LogSaver.FileAppenderHandler - Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+1848 [1] INFO  LogSaver.FileAppenderHandler - This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+1920 [1] INFO  LogSaver.FileAppenderHandler - First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+7845 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:\Source
+7845 [1] INFO  LogSaver.FileAppenderHandler - Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+14892 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:\Target
+14893 [1] INFO  LogSaver.FileAppenderHandler - Third question is to define File Generation Type: Automated where programm will create new files 
+                on his own or manual where user needs to create it on his own
+21054 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: Automated
+21056 [1] INFO  LogSaver.FileAppenderHandler - Fourth question is to define copying frequency. Correct values are from 1 to 12 per minute
+22960 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: 1
+39783 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 copying files from C:\Source to C:\Target every: 60 seconds
+56291 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_b166753f-d875-402e-a412-4837acc39081
+77056 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+77151 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Target
+1276 [1] INFO  LogSaver.FileAppenderHandler - This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+1351 [1] INFO  LogSaver.FileAppenderHandler - First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+7835 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:\Source
+7836 [1] INFO  LogSaver.FileAppenderHandler - Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+12356 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:\Target
+12357 [1] INFO  LogSaver.FileAppenderHandler - Third question is to define File Generation Type: Automated where programm will create new files 
+                on his own or manual where user needs to create it on his own
+15720 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: 1
+15723 [1] INFO  LogSaver.FileAppenderHandler - Fourth question is to define copying frequency. Correct values are from 1 to 12 per minute
+19893 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: 1
+913  [1] INFO  LogSaver.FileAppenderHandler - This application is used for synchonizing files between 2 Dictionaries. To proceed please answer a few questions
+993  [1] INFO  LogSaver.FileAppenderHandler - First question is to define Source Directory location like: C:\SampleSourceDirectory. 
+                Please don't use empty value or invalid characters
+6112 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:\Source
+6113 [1] INFO  LogSaver.FileAppenderHandler - Second question is to define Target Directory location like: C:\SampleDestinationDirectory. 
+                Please don't use empty value or invalid characters
+14128 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: C:\Target
+14129 [1] INFO  LogSaver.FileAppenderHandler - Third question is to define File Generation Type: Automated where programm will create new files 
+                on his own or manual where user needs to create it on his own
+17249 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: Automated
+17251 [1] INFO  LogSaver.FileAppenderHandler - Fourth question is to define copying frequency. Correct values are from 1 to 12 per minute
+18588 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: 1
+36886 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 iterations of copying files from C:\Source to C:\Target every: 60 seconds
+42823 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_fce29439-8fac-483b-91c0-eaaf3a917854
+51640 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+68271 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Target
+4912 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+7598 [1] INFO  LogSaver.FileAppenderHandler - Please manually add Files in C:\Source as a part of manual execution strategy
+21796 [1] INFO  LogSaver.FileAppenderHandler - Copying Files to Target in manual execution strategy
+3311 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+4290 [1] INFO  LogSaver.FileAppenderHandler - Please manually add Files in C:\Source as a part of manual execution strategy
+5624 [1] INFO  LogSaver.FileAppenderHandler - Copying Files to Target in manual execution strategy
+5701 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+6215 [1] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+19312 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+23694 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_5e77f5bd-2803-4b03-9307-54f3e8dc7858
+33558 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+40571 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+86399 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+23092 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+27260 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_5cf44f9b-d252-48f2-b3a3-517b0359a803
+42226 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+51181 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+76713 [1] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+77816 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+77858 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+77884 [1] INFO  LogSaver.FileAppenderHandler - 0 iteration performed correctly
+140986 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_51c75dac-e447-4ad0-b28e-a1047ffddf9c
+144021 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+153410 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+155983 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+181514 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+181561 [1] INFO  LogSaver.FileAppenderHandler - 1 iteration performed correctly
+4742 [1] INFO  LogSaver.FileAppenderHandler - Performing 5 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+9885 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_96261c45-2e26-4ce5-86b0-89d13691af93
+22340 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+29867 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+100265 [1] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+101372 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+101425 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+101500 [1] INFO  LogSaver.FileAppenderHandler - 0 iteration performed correctly
+166099 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_a2aa75d2-2478-4778-ba82-975226d8f0fa
+171281 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+173193 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+175963 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+175963 [11] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+176704 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+178194 [1] INFO  LogSaver.FileAppenderHandler - 1 iteration performed correctly
+242285 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_377c15fd-6664-413a-8e95-1f49278dcded
+245147 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+245363 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+246756 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+247153 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+247594 [7] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+248323 [1] INFO  LogSaver.FileAppenderHandler - 2 iteration performed correctly
+6847 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 iterations of copying files from C:\Source to C:\Destination every: 1 seconds
+35272 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_ae340c9d-98bc-4c22-81ad-a3c3bff5be58
+36322 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+36765 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+40703 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+41014 [3] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+41014 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+41351 [1] INFO  LogSaver.FileAppenderHandler - 0 iteration performed correctly
+50900 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_6693479d-5b6c-4e3b-bf1f-eaefc5367b7f
+51090 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+51090 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+51405 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+51635 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+51982 [3] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+51990 [1] INFO  LogSaver.FileAppenderHandler - 1 iteration performed correctly
+54711 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_029d5953-1eb0-47bd-8346-2dd70bd08179
+54896 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+54897 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+55100 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+55262 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+55998 [12] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+56006 [1] INFO  LogSaver.FileAppenderHandler - 2 iteration performed correctly
+91104 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_0ccc62fc-2692-430f-87b2-346f817bc704
+91313 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+91313 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+91670 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+91853 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+92235 [11] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+92241 [1] INFO  LogSaver.FileAppenderHandler - 3 iteration performed correctly
+94784 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_9a5c5f9c-0429-4b06-a1c5-f8e4015eada1
+94959 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+94960 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+95161 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+95341 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+95701 [11] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+95710 [1] INFO  LogSaver.FileAppenderHandler - 4 iteration performed correctly
+99100 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_eb395e50-7cf4-40f5-82ee-c91961b7b96c
+99285 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+99286 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+105285 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+105447 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+105834 [12] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+106034 [1] INFO  LogSaver.FileAppenderHandler - 5 iteration performed correctly
+108517 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_9e1f322d-cfb1-4dc9-be82-1ba81c3972fa
+108707 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+108707 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+108908 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+109098 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+109468 [11] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+109644 [1] INFO  LogSaver.FileAppenderHandler - 6 iteration performed correctly
+112331 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_18824b53-84a6-4375-9b44-6231429fe49c
+112554 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+112554 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+112910 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+113198 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+113577 [3] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+113752 [1] INFO  LogSaver.FileAppenderHandler - 7 iteration performed correctly
+131231 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_2dd82e91-2bdf-4de2-94e3-9405e09e83ee
+131410 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+131410 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+131587 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+131757 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+132124 [11] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+132328 [1] INFO  LogSaver.FileAppenderHandler - 8 iteration performed correctly
+134835 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_7e438372-fe7e-456c-bf6c-0d5bbe4068e8
+135022 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+135022 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+135218 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+135398 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+135807 [14] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+136012 [1] INFO  LogSaver.FileAppenderHandler - 9 iteration performed correctly
+4106 [1] INFO  LogSaver.FileAppenderHandler - Performing 10 iterations of copying files from C:\Source to C:\Destination every: 60 seconds
+9984 [1] INFO  LogSaver.FileAppenderHandler - Prepare new file in source directory with name: TestFile_c0b59613-c12e-45b7-bb43-10db91cc1b07
+10168 [1] INFO  LogSaver.FileAppenderHandler - Copy Files to Target in automated execution strategy
+10259 [1] INFO  LogSaver.FileAppenderHandler - Copy Files from: C:\Source to C:\Destination
+10979 [1] INFO  LogSaver.FileAppenderHandler - Get Source Md5 in automated execution strategy
+11400 [1] INFO  LogSaver.FileAppenderHandler - Get Target Md5s in automated execution strategy
+11628 [5] INFO  LogSaver.FileAppenderHandler - Copying Files finished successfully
+11912 [1] INFO  LogSaver.FileAppenderHandler - 0 iteration performed correctly

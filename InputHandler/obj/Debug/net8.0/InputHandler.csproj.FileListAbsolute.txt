@@ -1,0 +1,17 @@
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\bin\Debug\net8.0\InputHandler.deps.json
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\bin\Debug\net8.0\InputHandler.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\bin\Debug\net8.0\InputHandler.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\InputHandler.csproj.AssemblyReference.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\InputHandler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\InputHandler.AssemblyInfoInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\InputHandler.AssemblyInfo.cs
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\InputHandler.csproj.CoreCompileInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\InputHan.8A95158E.Up2Date
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\InputHandler.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\refint\InputHandler.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\InputHandler.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\obj\Debug\net8.0\ref\InputHandler.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\bin\Debug\net8.0\LogSaver.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\bin\Debug\net8.0\LogSaver.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\bin\Debug\net8.0\ExceptionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\InputHandler\bin\Debug\net8.0\ExceptionManager.pdb

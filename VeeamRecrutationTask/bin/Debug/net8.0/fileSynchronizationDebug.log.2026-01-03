@@ -1,0 +1,3 @@
+368  [1] INFO  LogSaver.FileAppenderHandler - Info test 3
+2450 [1] INFO  LogSaver.FileAppenderHandler - Info test 4
+23892 [1] INFO  LogSaver.FileAppenderHandler - Inserted value is: ggg

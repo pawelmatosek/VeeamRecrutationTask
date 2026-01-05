@@ -1,0 +1,15 @@
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\bin\Debug\net8.0\LogSaver.deps.json
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\bin\Debug\net8.0\LogSaver.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\bin\Debug\net8.0\LogSaver.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\LogSaver.csproj.AssemblyReference.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\LogSaver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\LogSaver.AssemblyInfoInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\LogSaver.AssemblyInfo.cs
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\LogSaver.csproj.CoreCompileInputs.cache
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\LogSaver.csproj.Up2Date
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\LogSaver.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\refint\LogSaver.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\LogSaver.pdb
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\obj\Debug\net8.0\ref\LogSaver.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\bin\Debug\net8.0\ExceptionManager.dll
+C:\Users\pawel\OneDrive\Desktop\kodzik\LogSaver\bin\Debug\net8.0\ExceptionManager.pdb

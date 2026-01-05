@@ -1,0 +1,526 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\VeeamRecrutationTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\executionstrategycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC89910D-CD99-49B4-82F3-DF26F802FF70}|VeeamRecrutationTask.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\veeamrecrutationtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC89910D-CD99-49B4-82F3-DF26F802FF70}|VeeamRecrutationTask.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\automatedexecutionstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\executionstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06479A32-7890-40F0-8C82-393D0D5C2E6C}|..\\FileHandler\\FileHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\filehandler\\directoryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06479A32-7890-40F0-8C82-393D0D5C2E6C}|..\\FileHandler\\FileHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\filehandler\\directorysynchronizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\md5handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\iexecutionstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\manualexecutionstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\directoryextenstions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2527B6C3-4DA1-400D-A511-529452C1C37A}|..\\ExceptionManager\\ExceptionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\exceptionmanager\\filehandlerexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2527B6C3-4DA1-400D-A511-529452C1C37A}|..\\ExceptionManager\\ExceptionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\exceptionmanager\\executionmanagerexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C0249DF-109B-4C3F-AB30-8AA294A08AD6}|..\\InputHandler\\InputHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\inputhandler\\inputdescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C7C77E-0975-44DC-841B-E6B8CF41CE14}|..\\LogSaver\\LogSaver.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\logsaver\\fileappenderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C0249DF-109B-4C3F-AB30-8AA294A08AD6}|..\\InputHandler\\InputHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\inputhandler\\inputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C0249DF-109B-4C3F-AB30-8AA294A08AD6}|..\\InputHandler\\InputHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\inputhandler\\inputhandler.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C0249DF-109B-4C3F-AB30-8AA294A08AD6}|..\\InputHandler\\InputHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\inputhandler\\inputdescriptionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C0249DF-109B-4C3F-AB30-8AA294A08AD6}|..\\InputHandler\\InputHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\inputhandler\\inputhandler.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C7C77E-0975-44DC-841B-E6B8CF41CE14}|..\\LogSaver\\LogSaver.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\logsaver\\logsaver.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C7C77E-0975-44DC-841B-E6B8CF41CE14}|..\\LogSaver\\LogSaver.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\logsaver\\logsaver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C0249DF-109B-4C3F-AB30-8AA294A08AD6}|..\\InputHandler\\InputHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\inputhandler\\filegenerationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06479A32-7890-40F0-8C82-393D0D5C2E6C}|..\\FileHandler\\FileHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\filehandler\\filehandler.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06479A32-7890-40F0-8C82-393D0D5C2E6C}|..\\FileHandler\\FileHandler.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\filehandler\\filehandler.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\executionmanager.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF7081B-E5E2-402F-8E0F-381EB6A936BD}|..\\ExecutionManager\\ExecutionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\executionmanager\\executionmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2527B6C3-4DA1-400D-A511-529452C1C37A}|..\\ExceptionManager\\ExceptionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\exceptionmanager\\exceptionmanager.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2527B6C3-4DA1-400D-A511-529452C1C37A}|..\\ExceptionManager\\ExceptionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\exceptionmanager\\exceptionmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2527B6C3-4DA1-400D-A511-529452C1C37A}|..\\ExceptionManager\\ExceptionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\exceptionmanager\\processmanagerexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2527B6C3-4DA1-400D-A511-529452C1C37A}|..\\ExceptionManager\\ExceptionManager.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\exceptionmanager\\systemconfigexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C7C77E-0975-44DC-841B-E6B8CF41CE14}|..\\LogSaver\\LogSaver.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\logsaver\\loggerconfig.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC89910D-CD99-49B4-82F3-DF26F802FF70}|VeeamRecrutationTask.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\veeamrecrutationtask\\veeamrecrutationtask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AC89910D-CD99-49B4-82F3-DF26F802FF70}|VeeamRecrutationTask.csproj|solutionrelative:veeamrecrutationtask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC89910D-CD99-49B4-82F3-DF26F802FF70}|VeeamRecrutationTask.csproj|c:\\users\\pawel\\onedrive\\desktop\\kodzik\\veeamrecrutationtask\\veeamrecrutationtask.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AC89910D-CD99-49B4-82F3-DF26F802FF70}|VeeamRecrutationTask.csproj|solutionrelative:veeamrecrutationtask.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExecutionStrategyContext.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ExecutionStrategyContext.cs",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\ExecutionStrategyContext.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ExecutionStrategyContext.cs",
+              "RelativeToolTip": "..\\ExecutionManager\\ExecutionStrategyContext.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T13:16:02.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AutomatedExecutionStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\AutomatedExecutionStrategy.cs",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\AutomatedExecutionStrategy.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\AutomatedExecutionStrategy.cs",
+              "RelativeToolTip": "..\\ExecutionManager\\AutomatedExecutionStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T16:24:26.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DirectorySynchronizer.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\FileHandler\\DirectorySynchronizer.cs",
+              "RelativeDocumentMoniker": "..\\FileHandler\\DirectorySynchronizer.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\FileHandler\\DirectorySynchronizer.cs",
+              "RelativeToolTip": "..\\FileHandler\\DirectorySynchronizer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAASwCsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T17:02:40.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DirectoryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\FileHandler\\DirectoryHandler.cs",
+              "RelativeDocumentMoniker": "..\\FileHandler\\DirectoryHandler.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\FileHandler\\DirectoryHandler.cs",
+              "RelativeToolTip": "..\\FileHandler\\DirectoryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T16:53:03.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Md5Handler.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\Md5Handler.cs",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\Md5Handler.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\Md5Handler.cs",
+              "RelativeToolTip": "..\\ExecutionManager\\Md5Handler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T15:05:43.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManualExecutionStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ManualExecutionStrategy.cs",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\ManualExecutionStrategy.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ManualExecutionStrategy.cs",
+              "RelativeToolTip": "..\\ExecutionManager\\ManualExecutionStrategy.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAWwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:59:07.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExecutionStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ExecutionStrategy.cs",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\ExecutionStrategy.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ExecutionStrategy.cs",
+              "RelativeToolTip": "..\\ExecutionManager\\ExecutionStrategy.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:25:54.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IExecutionStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\IExecutionStrategy.cs",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\IExecutionStrategy.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\IExecutionStrategy.cs",
+              "RelativeToolTip": "..\\ExecutionManager\\IExecutionStrategy.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T12:49:03.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DirectoryExtenstions.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\DirectoryExtenstions.cs",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\DirectoryExtenstions.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\DirectoryExtenstions.cs",
+              "RelativeToolTip": "..\\ExecutionManager\\DirectoryExtenstions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T16:18:39.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\VeeamRecrutationTask\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\VeeamRecrutationTask\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T16:40:55.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FileHandlerException.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\FileHandlerException.cs",
+              "RelativeDocumentMoniker": "..\\ExceptionManager\\FileHandlerException.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\FileHandlerException.cs",
+              "RelativeToolTip": "..\\ExceptionManager\\FileHandlerException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T14:29:24.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExecutionManagerException.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\ExecutionManagerException.cs",
+              "RelativeDocumentMoniker": "..\\ExceptionManager\\ExecutionManagerException.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\ExecutionManagerException.cs",
+              "RelativeToolTip": "..\\ExceptionManager\\ExecutionManagerException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T17:14:23.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InputDescription.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputDescription.cs",
+              "RelativeDocumentMoniker": "..\\InputHandler\\InputDescription.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputDescription.cs",
+              "RelativeToolTip": "..\\InputHandler\\InputDescription.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T13:53:28.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FileAppenderHandler.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\LogSaver\\FileAppenderHandler.cs",
+              "RelativeDocumentMoniker": "..\\LogSaver\\FileAppenderHandler.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\LogSaver\\FileAppenderHandler.cs",
+              "RelativeToolTip": "..\\LogSaver\\FileAppenderHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T18:14:43.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InputHandler.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputHandler.cs",
+              "RelativeDocumentMoniker": "..\\InputHandler\\InputHandler.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputHandler.cs",
+              "RelativeToolTip": "..\\InputHandler\\InputHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T13:37:23.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LogSaver.csproj",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\LogSaver\\LogSaver.csproj",
+              "RelativeDocumentMoniker": "..\\LogSaver\\LogSaver.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\LogSaver\\LogSaver.csproj",
+              "RelativeToolTip": "..\\LogSaver\\LogSaver.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-03T15:15:16.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InputHandler",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputHandler.csproj",
+              "RelativeDocumentMoniker": "..\\InputHandler\\InputHandler.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputHandler.csproj",
+              "RelativeToolTip": "..\\InputHandler\\InputHandler.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T17:28:30.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LogSaver",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\LogSaver\\LogSaver.csproj",
+              "RelativeDocumentMoniker": "..\\LogSaver\\LogSaver.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\LogSaver\\LogSaver.csproj",
+              "RelativeToolTip": "..\\LogSaver\\LogSaver.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T17:27:54.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InputHandler.csproj",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputHandler.csproj",
+              "RelativeDocumentMoniker": "..\\InputHandler\\InputHandler.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputHandler.csproj",
+              "RelativeToolTip": "..\\InputHandler\\InputHandler.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T14:50:09.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InputDescriptionValidator.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputDescriptionValidator.cs",
+              "RelativeDocumentMoniker": "..\\InputHandler\\InputDescriptionValidator.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\InputDescriptionValidator.cs",
+              "RelativeToolTip": "..\\InputHandler\\InputDescriptionValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T14:20:20.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileGenerationType.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\FileGenerationType.cs",
+              "RelativeDocumentMoniker": "..\\InputHandler\\FileGenerationType.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\InputHandler\\FileGenerationType.cs",
+              "RelativeToolTip": "..\\InputHandler\\FileGenerationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:50:17.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FileHandler",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\FileHandler\\FileHandler.csproj",
+              "RelativeDocumentMoniker": "..\\FileHandler\\FileHandler.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\FileHandler\\FileHandler.csproj",
+              "RelativeToolTip": "..\\FileHandler\\FileHandler.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T16:59:05.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FileHandler.csproj",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\FileHandler\\FileHandler.csproj",
+              "RelativeDocumentMoniker": "..\\FileHandler\\FileHandler.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\FileHandler\\FileHandler.csproj",
+              "RelativeToolTip": "..\\FileHandler\\FileHandler.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-01T16:52:45.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ExecutionManager",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ExecutionManager.csproj",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\ExecutionManager.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ExecutionManager.csproj",
+              "RelativeToolTip": "..\\ExecutionManager\\ExecutionManager.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T16:58:34.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ExecutionManager.csproj",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ExecutionManager.csproj",
+              "RelativeDocumentMoniker": "..\\ExecutionManager\\ExecutionManager.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExecutionManager\\ExecutionManager.csproj",
+              "RelativeToolTip": "..\\ExecutionManager\\ExecutionManager.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-04T16:24:20.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ExceptionManager",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\ExceptionManager.csproj",
+              "RelativeDocumentMoniker": "..\\ExceptionManager\\ExceptionManager.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\ExceptionManager.csproj",
+              "RelativeToolTip": "..\\ExceptionManager\\ExceptionManager.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T16:58:24.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ExceptionManager.csproj",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\ExceptionManager.csproj",
+              "RelativeDocumentMoniker": "..\\ExceptionManager\\ExceptionManager.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\ExceptionManager.csproj",
+              "RelativeToolTip": "..\\ExceptionManager\\ExceptionManager.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T12:36:22.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProcessManagerException.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\ProcessManagerException.cs",
+              "RelativeDocumentMoniker": "..\\ExceptionManager\\ProcessManagerException.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\ProcessManagerException.cs",
+              "RelativeToolTip": "..\\ExceptionManager\\ProcessManagerException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T17:16:21.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SystemConfigException.cs",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\SystemConfigException.cs",
+              "RelativeDocumentMoniker": "..\\ExceptionManager\\SystemConfigException.cs",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\ExceptionManager\\SystemConfigException.cs",
+              "RelativeToolTip": "..\\ExceptionManager\\SystemConfigException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T17:09:58.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoggerConfig.xml",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\LogSaver\\LoggerConfig.xml",
+              "RelativeDocumentMoniker": "..\\LogSaver\\LoggerConfig.xml",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\LogSaver\\LoggerConfig.xml",
+              "RelativeToolTip": "..\\LogSaver\\LoggerConfig.xml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-03T15:29:16.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "VeeamRecrutationTask",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\VeeamRecrutationTask\\VeeamRecrutationTask.csproj",
+              "RelativeDocumentMoniker": "VeeamRecrutationTask.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\VeeamRecrutationTask\\VeeamRecrutationTask.csproj",
+              "RelativeToolTip": "VeeamRecrutationTask.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T12:56:27.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "VeeamRecrutationTask.csproj",
+              "DocumentMoniker": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\VeeamRecrutationTask\\VeeamRecrutationTask.csproj",
+              "RelativeDocumentMoniker": "VeeamRecrutationTask.csproj",
+              "ToolTip": "C:\\Users\\pawel\\OneDrive\\Desktop\\kodzik\\VeeamRecrutationTask\\VeeamRecrutationTask.csproj",
+              "RelativeToolTip": "VeeamRecrutationTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T12:34:26.737Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
